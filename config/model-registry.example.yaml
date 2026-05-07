@@ -1,0 +1,10 @@
+models:
+  - key: "main_2d_style"
+    display_name: "Main 2D Style Model"
+    provider: "comfyui"
+    checkpoint_name: "replace-with-checkpoint.safetensors"
+    recommended_workflows:
+      - "prop_icon_basic"
+      - "scene_prop_basic"
+    notes: "Use for stylized 2D assets."
+

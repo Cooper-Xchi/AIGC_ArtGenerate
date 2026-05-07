@@ -1,0 +1,37 @@
+{
+  "asset_id": "prop_lantern_001",
+  "source_brief": "pipeline/briefs/prop_lantern_001.yaml",
+  "asset_type": "prop",
+  "status": "approved",
+  "generator": {
+    "provider": "tbd",
+    "model": "tbd",
+    "workflow": "tbd",
+    "seed": 123456
+  },
+  "prompt": {
+    "positive": "tbd",
+    "negative": "blurry, photorealistic, text, watermark"
+  },
+  "outputs": [
+    {
+      "file": "output/prop_lantern_001/approved.png",
+      "width": 1024,
+      "height": 1024,
+      "background": "transparent"
+    }
+  ],
+  "unity_import": {
+    "texture_type": "Sprite",
+    "sprite_mode": "Single",
+    "pixels_per_unit": 100,
+    "filter_mode": "Bilinear",
+    "compression": "Normal"
+  },
+  "review": {
+    "approved_by": "tbd",
+    "approved_at": "2026-05-07T00:00:00Z",
+    "notes": "tbd"
+  }
+}
+

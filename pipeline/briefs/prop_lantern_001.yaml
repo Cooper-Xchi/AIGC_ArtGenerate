@@ -1,0 +1,22 @@
+asset_id: prop_lantern_001
+asset_type: prop
+usage_scene: topdown_fantasy_village
+style_tags:
+  - stylized
+  - hand_painted
+  - warm_lighting
+target_resolution: 1024x1024
+background: transparent
+variation_count: 4
+unity_import_type: sprite_single
+delivery_format: png
+prompt_goal: >
+  Create a stylized fantasy lantern prop for use in a top-down village scene.
+negative_constraints:
+  - blurry
+  - photorealistic
+  - text
+  - watermark
+notes: >
+  Keep silhouette clear at small sizes. Favor readable shape and warm emissive mood.
+

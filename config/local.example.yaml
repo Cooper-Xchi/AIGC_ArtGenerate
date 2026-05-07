@@ -1,0 +1,21 @@
+comfyui:
+  base_url: "http://127.0.0.1:8188"
+  output_dir: "/absolute/path/to/ComfyUI/output"
+  api_mode: "prompt"
+
+defaults:
+  provider: "comfyui"
+  workflow: "prop_icon_basic"
+  model: "replace-with-your-model-name"
+  width: 1024
+  height: 1024
+  steps: 28
+  cfg: 7.0
+  sampler: "euler"
+  scheduler: "normal"
+
+paths:
+  generated_root: "assets/generated"
+  approved_root: "assets/approved"
+  manifest_root: "pipeline/manifests"
+
