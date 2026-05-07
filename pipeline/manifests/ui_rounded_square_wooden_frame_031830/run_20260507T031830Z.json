@@ -1,0 +1,65 @@
+{
+  "asset_id": "ui_rounded_square_wooden_frame_031830",
+  "run_id": "run_20260507T031830Z",
+  "source_brief": "pipeline/briefs/ui_rounded_square_wooden_frame_031830.yaml",
+  "asset_type": "ui",
+  "output_category": "ui",
+  "status": "generated",
+  "generator": {
+    "provider": "comfyui",
+    "model": "sd_xl_base_1.0.safetensors",
+    "workflow": "prop_icon_basic",
+    "seed": 1497658433,
+    "steps": 12,
+    "cfg": 7.0,
+    "sampler": "euler",
+    "scheduler": "normal",
+    "batch_size": 1,
+    "prompt_id": "e2a058ef-4efb-42af-b641-2dedf16d382c"
+  },
+  "prompt": {
+    "positive": "Create a clean game UI frame for login panel, featuring rounded square wooden frame, wooden, polished, game ui material and finish, transparent background, centered empty area, clear readable silhouette, usable as a polished Unity login panel element. Additional notes: empty center, rounded corners, decorative but readable border. style: wooden, polished, game ui. usage scene: login panel. background: transparent",
+    "negative": "blurry, photorealistic, text, watermark"
+  },
+  "outputs": {
+    "generated_dir": "assets/generated/ui_rounded_square_wooden_frame_031830/run_20260507T031830Z",
+    "approved_dir": "assets/approved/ui_rounded_square_wooden_frame_031830",
+    "project_output_dir": "asset_output/ui/ui_rounded_square_wooden_frame_031830/run_20260507T031830Z",
+    "delivery_format": "png",
+    "filename_prefix": "ui_rounded_square_wooden_frame_031830/run_20260507T031830Z/ui_rounded_square_wooden_frame_031830",
+    "collected_files": [
+      "asset_output/ui/ui_rounded_square_wooden_frame_031830/run_20260507T031830Z/ui_rounded_square_wooden_frame_031830_00001_.png"
+    ],
+    "comfyui_files": [
+      "/Users/chenhongchi/Documents/ComfyUI/output/ui_rounded_square_wooden_frame_031830/run_20260507T031830Z/ui_rounded_square_wooden_frame_031830_00001_.png"
+    ]
+  },
+  "asset_spec": {
+    "usage_scene": "login panel",
+    "style_tags": [
+      "wooden",
+      "polished",
+      "game ui"
+    ],
+    "background": "transparent",
+    "width": 512,
+    "height": 512,
+    "variation_count": 1
+  },
+  "unity_import": {
+    "texture_type": "Sprite",
+    "sprite_mode": "Single",
+    "pixels_per_unit": 100,
+    "filter_mode": "Bilinear",
+    "compression": "Normal"
+  },
+  "review": {
+    "approved_by": null,
+    "approved_at": null,
+    "notes": "empty center, rounded corners, decorative but readable border"
+  },
+  "timestamps": {
+    "created_at": "2026-05-07T03:18:30+00:00",
+    "generated_at": "2026-05-07T03:18:35Z"
+  }
+}

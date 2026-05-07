@@ -1,0 +1,20 @@
+asset_id: icon_blue_crystal_sword_icon_031456
+asset_type: prop
+output_category: icons
+usage_scene: ui_inventory
+style_tags:
+- stylized
+- fantasy
+- clean shape
+target_resolution: 512x512
+background: transparent
+variation_count: 1
+unity_import_type: sprite_single
+delivery_format: png
+prompt_goal: Create blue crystal sword icon for a Unity game asset pipeline
+negative_constraints:
+- blurry
+- photorealistic
+- text
+- watermark
+notes: sharp silhouette

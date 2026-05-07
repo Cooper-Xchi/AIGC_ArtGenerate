@@ -1,0 +1,18 @@
+asset_id: ui_asset_20260507_031646_031646
+asset_type: ui
+output_category: ui
+usage_scene: "\u767B\u5F55\u9762\u677F"
+style_tags:
+- "\u6728\u8D28"
+target_resolution: 128*128
+background: "\u900F\u660E\u80CC\u666F"
+variation_count: 1
+unity_import_type: sprite_single
+delivery_format: png
+prompt_goal: "Create \u89D2\u65B9\u5F62\u6846 for a Unity game asset pipeline"
+negative_constraints:
+- blurry
+- photorealistic
+- text
+- watermark
+notes: "\u65E0"

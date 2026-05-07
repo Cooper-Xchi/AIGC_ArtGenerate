@@ -31,6 +31,12 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--steps", type=int, help="Optional steps override.")
     parser.add_argument("--cfg", type=float, help="Optional cfg override.")
     parser.add_argument("--batch-size", type=int, help="Optional batch size override.")
+    parser.add_argument(
+        "--wait-timeout",
+        type=int,
+        default=900,
+        help="Seconds to wait for ComfyUI completion and file collection.",
+    )
     return parser.parse_args()
 
 
@@ -86,7 +92,26 @@ def main() -> None:
         "--prompt-file",
         output_path.as_posix(),
     ]
-    subprocess.run(submit_command, check=True)
+    submit_result = subprocess.run(submit_command, check=True, capture_output=True, text=True)
+    if submit_result.stdout:
+        print(submit_result.stdout.strip())
+
+    response = json.loads(submit_result.stdout)
+    prompt_id = response["prompt_id"]
+
+    collect_command = [
+        sys.executable,
+        "scripts/comfyui/collect_outputs.py",
+        "--manifest",
+        args.manifest,
+        "--prompt-id",
+        prompt_id,
+        "--config",
+        args.config,
+        "--timeout",
+        str(args.wait_timeout),
+    ]
+    subprocess.run(collect_command, check=True)
 
     print(output_path.as_posix())
 

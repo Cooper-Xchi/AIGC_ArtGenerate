@@ -1,5 +1,6 @@
 asset_id: prop_lantern_001
 asset_type: prop
+output_category: icons
 usage_scene: topdown_fantasy_village
 style_tags:
   - stylized
@@ -19,4 +20,3 @@ negative_constraints:
   - watermark
 notes: >
   Keep silhouette clear at small sizes. Favor readable shape and warm emissive mood.
-

@@ -1,0 +1,63 @@
+{
+  "asset_id": "ui_asset_20260507_031646_031646",
+  "run_id": "run_20260507T031646Z",
+  "source_brief": "pipeline/briefs/ui_asset_20260507_031646_031646.yaml",
+  "asset_type": "ui",
+  "output_category": "ui",
+  "status": "generated",
+  "generator": {
+    "provider": "comfyui",
+    "model": "sd_xl_base_1.0.safetensors",
+    "workflow": "prop_icon_basic",
+    "seed": 818150226,
+    "steps": 12,
+    "cfg": 7.0,
+    "sampler": "euler",
+    "scheduler": "normal",
+    "batch_size": 1,
+    "prompt_id": "ab2d995c-8a8e-4531-9056-236540f93ed3"
+  },
+  "prompt": {
+    "positive": "Create 角方形框 for a Unity game asset pipeline. style: 木质. usage scene: 登录面板. background: 透明背景",
+    "negative": "blurry, photorealistic, text, watermark"
+  },
+  "outputs": {
+    "generated_dir": "assets/generated/ui_asset_20260507_031646_031646/run_20260507T031646Z",
+    "approved_dir": "assets/approved/ui_asset_20260507_031646_031646",
+    "project_output_dir": "asset_output/ui/ui_asset_20260507_031646_031646/run_20260507T031646Z",
+    "delivery_format": "png",
+    "filename_prefix": "ui_asset_20260507_031646_031646/run_20260507T031646Z/ui_asset_20260507_031646_031646",
+    "collected_files": [
+      "asset_output/ui/ui_asset_20260507_031646_031646/run_20260507T031646Z/ui_asset_20260507_031646_031646_00001_.png"
+    ],
+    "comfyui_files": [
+      "/Users/chenhongchi/Documents/ComfyUI/output/ui_asset_20260507_031646_031646/run_20260507T031646Z/ui_asset_20260507_031646_031646_00001_.png"
+    ]
+  },
+  "asset_spec": {
+    "usage_scene": "登录面板",
+    "style_tags": [
+      "木质"
+    ],
+    "background": "透明背景",
+    "width": 512,
+    "height": 512,
+    "variation_count": 1
+  },
+  "unity_import": {
+    "texture_type": "Sprite",
+    "sprite_mode": "Single",
+    "pixels_per_unit": 100,
+    "filter_mode": "Bilinear",
+    "compression": "Normal"
+  },
+  "review": {
+    "approved_by": null,
+    "approved_at": null,
+    "notes": "无"
+  },
+  "timestamps": {
+    "created_at": "2026-05-07T03:16:46+00:00",
+    "generated_at": "2026-05-07T03:16:51Z"
+  }
+}

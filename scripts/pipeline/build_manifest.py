@@ -73,6 +73,7 @@ def normalize_prompt(brief: dict) -> tuple[str, str]:
 
 def parse_resolution(value: str, fallback_width: int, fallback_height: int) -> tuple[int, int]:
     text = str(value or "").lower().strip()
+    text = text.replace("*", "x").replace("×", "x")
     if "x" not in text:
         return fallback_width, fallback_height
     left, right = text.split("x", 1)
@@ -84,6 +85,13 @@ def parse_resolution(value: str, fallback_width: int, fallback_height: int) -> t
 
 def ensure_parent(path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
+
+
+def slugify(value: str) -> str:
+    text = "".join(ch.lower() if ch.isalnum() else "_" for ch in value.strip())
+    while "__" in text:
+        text = text.replace("__", "_")
+    return text.strip("_") or "misc"
 
 
 def main() -> None:
@@ -109,6 +117,8 @@ def main() -> None:
     generated_root = Path(paths.get("generated_root", "assets/generated"))
     approved_root = Path(paths.get("approved_root", "assets/approved"))
     manifest_root = Path(paths.get("manifest_root", "pipeline/manifests"))
+    project_output_root = Path(paths.get("project_output_root", "asset_output"))
+    output_category = slugify(str(brief.get("output_category") or brief.get("asset_type") or "misc"))
 
     output_path = (
         Path(args.output)
@@ -119,6 +129,10 @@ def main() -> None:
 
     generated_dir = generated_root / asset_id / run_id
     approved_dir = approved_root / asset_id
+    if output_category == "ui":
+        project_output_dir = project_output_root / output_category
+    else:
+        project_output_dir = project_output_root / output_category / asset_id / run_id
     submitted_at = datetime.now(UTC).replace(microsecond=0).isoformat()
 
     manifest = {
@@ -126,6 +140,7 @@ def main() -> None:
         "run_id": run_id,
         "source_brief": brief_path.as_posix(),
         "asset_type": brief.get("asset_type", "unknown"),
+        "output_category": output_category,
         "status": "draft",
         "generator": {
             "provider": defaults.get("provider", "comfyui"),
@@ -145,8 +160,10 @@ def main() -> None:
         "outputs": {
             "generated_dir": generated_dir.as_posix(),
             "approved_dir": approved_dir.as_posix(),
+            "project_output_dir": project_output_dir.as_posix(),
             "delivery_format": brief.get("delivery_format", "png"),
             "filename_prefix": f"{asset_id}/{run_id}/{asset_id}",
+            "collected_files": [],
         },
         "asset_spec": {
             "usage_scene": brief.get("usage_scene"),

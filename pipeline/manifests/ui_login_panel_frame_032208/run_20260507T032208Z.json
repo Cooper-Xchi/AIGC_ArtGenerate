@@ -1,0 +1,65 @@
+{
+  "asset_id": "ui_login_panel_frame_032208",
+  "run_id": "run_20260507T032208Z",
+  "source_brief": "pipeline/briefs/ui_login_panel_frame_032208.yaml",
+  "asset_type": "ui",
+  "output_category": "ui",
+  "status": "generated",
+  "generator": {
+    "provider": "comfyui",
+    "model": "sd_xl_base_1.0.safetensors",
+    "workflow": "prop_icon_basic",
+    "seed": 1394043654,
+    "steps": 12,
+    "cfg": 7.0,
+    "sampler": "euler",
+    "scheduler": "normal",
+    "batch_size": 1,
+    "prompt_id": "6127c85f-12b5-47c7-8d48-92eb4bda7f2d"
+  },
+  "prompt": {
+    "positive": "Create a clean game UI frame for login panel, featuring login panel frame, wooden, game ui, minimal decoration material and finish, fully transparent background outside the frame, transparent empty center hole, border only, isolated single object, clear readable silhouette, usable as a polished Unity login panel element. Additional notes: medium rounded corners, minimal decoration, fully transparent outside the border, transparent empty center, border/frame only, no solid panel fill, no background scene, no extra objects, clean readable border. style: wooden, game ui, minimal decoration. usage scene: login panel. background: transparent",
+    "negative": "blurry, photorealistic, text, watermark, background scene, filled center, solid panel"
+  },
+  "outputs": {
+    "generated_dir": "assets/generated/ui_login_panel_frame_032208/run_20260507T032208Z",
+    "approved_dir": "assets/approved/ui_login_panel_frame_032208",
+    "project_output_dir": "asset_output/ui/ui_login_panel_frame_032208/run_20260507T032208Z",
+    "delivery_format": "png",
+    "filename_prefix": "ui_login_panel_frame_032208/run_20260507T032208Z/ui_login_panel_frame_032208",
+    "collected_files": [
+      "asset_output/ui/ui_login_panel_frame_032208/run_20260507T032208Z/ui_login_panel_frame_032208_00001_.png"
+    ],
+    "comfyui_files": [
+      "/Users/chenhongchi/Documents/ComfyUI/output/ui_login_panel_frame_032208/run_20260507T032208Z/ui_login_panel_frame_032208_00001_.png"
+    ]
+  },
+  "asset_spec": {
+    "usage_scene": "login panel",
+    "style_tags": [
+      "wooden",
+      "game ui",
+      "minimal decoration"
+    ],
+    "background": "transparent",
+    "width": 512,
+    "height": 512,
+    "variation_count": 1
+  },
+  "unity_import": {
+    "texture_type": "Sprite",
+    "sprite_mode": "Single",
+    "pixels_per_unit": 100,
+    "filter_mode": "Bilinear",
+    "compression": "Normal"
+  },
+  "review": {
+    "approved_by": null,
+    "approved_at": null,
+    "notes": "medium rounded corners, minimal decoration, fully transparent outside the border, transparent empty center, border/frame only, no solid panel fill, no background scene, no extra objects, clean readable border"
+  },
+  "timestamps": {
+    "created_at": "2026-05-07T03:22:08+00:00",
+    "generated_at": "2026-05-07T03:22:14Z"
+  }
+}

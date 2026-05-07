@@ -1,0 +1,31 @@
+asset_id: ui_login_panel_frame_032208
+asset_type: ui
+output_category: ui
+usage_scene: login panel
+style_tags:
+- wooden
+- game ui
+- minimal decoration
+target_resolution: 128*128
+background: transparent
+variation_count: 1
+unity_import_type: sprite_single
+delivery_format: png
+prompt_goal: 'Create a clean game UI frame for login panel, featuring login panel
+  frame, wooden, game ui, minimal decoration material and finish, fully transparent
+  background outside the frame, transparent empty center hole, border only, isolated
+  single object, clear readable silhouette, usable as a polished Unity login panel
+  element. Additional notes: medium rounded corners, minimal decoration, fully transparent
+  outside the border, transparent empty center, border/frame only, no solid panel
+  fill, no background scene, no extra objects, clean readable border'
+negative_constraints:
+- blurry
+- photorealistic
+- text
+- watermark
+- background scene
+- filled center
+- solid panel
+notes: medium rounded corners, minimal decoration, fully transparent outside the border,
+  transparent empty center, border/frame only, no solid panel fill, no background
+  scene, no extra objects, clean readable border

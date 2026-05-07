@@ -1,0 +1,24 @@
+asset_id: ui_rounded_square_wooden_frame_031830
+asset_type: ui
+output_category: ui
+usage_scene: login panel
+style_tags:
+- wooden
+- polished
+- game ui
+target_resolution: 128*128
+background: transparent
+variation_count: 1
+unity_import_type: sprite_single
+delivery_format: png
+prompt_goal: 'Create a clean game UI frame for login panel, featuring rounded square
+  wooden frame, wooden, polished, game ui material and finish, transparent background,
+  centered empty area, clear readable silhouette, usable as a polished Unity login
+  panel element. Additional notes: empty center, rounded corners, decorative but readable
+  border'
+negative_constraints:
+- blurry
+- photorealistic
+- text
+- watermark
+notes: empty center, rounded corners, decorative but readable border

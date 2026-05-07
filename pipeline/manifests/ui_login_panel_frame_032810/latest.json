@@ -1,0 +1,63 @@
+{
+  "asset_id": "ui_login_panel_frame_032810",
+  "run_id": "run_20260507T032810Z",
+  "source_brief": "pipeline/briefs/ui_login_panel_frame_032810.yaml",
+  "asset_type": "ui",
+  "output_category": "ui",
+  "status": "generated",
+  "generator": {
+    "provider": "procedural_ui",
+    "model": "procedural_frame_v1",
+    "workflow": "ui_frame_procedural",
+    "seed": 0,
+    "steps": 28,
+    "cfg": 7.0,
+    "sampler": "euler",
+    "scheduler": "normal",
+    "batch_size": 1,
+    "prompt_id": null
+  },
+  "prompt": {
+    "positive": "Create a clean game UI frame for login panel, featuring login panel frame, wooden, game ui, minimal decoration material and finish, fully transparent background outside the frame, solid clean center panel, isolated single object, clear readable silhouette, usable as a polished Unity login panel element. Additional notes: medium rounded corners, minimal decoration, fully transparent outside the border, solid center panel fill, frame with readable inner area, no background scene, no extra objects, clean readable panel. style: wooden, game ui, minimal decoration. usage scene: login panel. background: transparent",
+    "negative": "blurry, photorealistic, text, watermark, background scene, extra objects"
+  },
+  "outputs": {
+    "generated_dir": "assets/generated/ui_login_panel_frame_032810/run_20260507T032810Z",
+    "approved_dir": "assets/approved/ui_login_panel_frame_032810",
+    "project_output_dir": "asset_output/ui/ui_login_panel_frame_032810/run_20260507T032810Z",
+    "delivery_format": "png",
+    "filename_prefix": "ui_login_panel_frame_032810/run_20260507T032810Z/ui_login_panel_frame_032810",
+    "collected_files": [
+      "asset_output/ui/ui_login_panel_frame_032810/run_20260507T032810Z/ui_login_panel_frame_032810_00001_.png"
+    ],
+    "comfyui_files": []
+  },
+  "asset_spec": {
+    "usage_scene": "login panel",
+    "style_tags": [
+      "wooden",
+      "game ui",
+      "minimal decoration"
+    ],
+    "background": "transparent",
+    "width": 128,
+    "height": 128,
+    "variation_count": 1
+  },
+  "unity_import": {
+    "texture_type": "Sprite",
+    "sprite_mode": "Single",
+    "pixels_per_unit": 100,
+    "filter_mode": "Bilinear",
+    "compression": "Normal"
+  },
+  "review": {
+    "approved_by": null,
+    "approved_at": null,
+    "notes": "medium rounded corners, minimal decoration, fully transparent outside the border, solid center panel fill, frame with readable inner area, no background scene, no extra objects, clean readable panel"
+  },
+  "timestamps": {
+    "created_at": "2026-05-07T03:28:10+00:00",
+    "generated_at": "2026-05-07T03:28:10Z"
+  }
+}

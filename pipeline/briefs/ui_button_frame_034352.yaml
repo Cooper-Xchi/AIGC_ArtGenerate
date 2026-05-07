@@ -1,0 +1,30 @@
+asset_id: ui_button_frame_034352
+asset_type: ui
+output_category: ui
+usage_scene: login panel
+style_tags:
+- wooden
+- game ui
+- moderate decoration
+target_resolution: 1024x1024
+background: transparent
+variation_count: 1
+unity_import_type: sprite_single
+delivery_format: png
+prompt_goal: 'Create a clean game UI frame for login panel, featuring button frame,
+  wooden, game ui, moderate decoration material and finish, fully transparent background
+  outside the frame, solid clean center panel, isolated single object, clear readable
+  silhouette, usable as a polished Unity login panel element. Additional notes: soft
+  rounded corners, moderate decoration, light panel, thin border, fully transparent
+  outside the border, solid center panel fill, frame with readable inner area, no
+  background scene, no extra objects, clean readable panel'
+negative_constraints:
+- blurry
+- photorealistic
+- text
+- watermark
+- background scene
+- extra objects
+notes: soft rounded corners, moderate decoration, light panel, thin border, fully
+  transparent outside the border, solid center panel fill, frame with readable inner
+  area, no background scene, no extra objects, clean readable panel

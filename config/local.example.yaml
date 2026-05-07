@@ -18,4 +18,4 @@ paths:
   generated_root: "assets/generated"
   approved_root: "assets/approved"
   manifest_root: "pipeline/manifests"
-
+  project_output_root: "asset_output"
